@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossaire - Quantum Computing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="glossaire.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Quantum</span>
+                <div class="logo-particle"></div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="fondations.html" class="nav-link">Les Fondations</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mecanique.html" class="nav-link">La Mécanique</a>
+                </li>
+                <li class="nav-item">
+                    <a href="impact.html" class="nav-link">L'Impact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="horizon.html" class="nav-link">L'Horizon</a>
+                </li>
+                <li class="nav-item">
+                    <a href="glossaire.html" class="nav-link active">Glossaire</a>
+                </li>
+            </ul>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Glossaire Quantique</h1>
+            <p class="hero-subtitle">
+                Découvrez et maîtrisez le vocabulaire essentiel de l'informatique quantique. 
+                Un guide complet des termes, concepts et définitions qui façonnent cette révolution technologique.
+            </p>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Rechercher un terme quantique..." autocomplete="off">
+                    <button class="search-btn" onclick="performSearch()">
+                        <span class="search-icon">🔍</span>
+                    </button>
+                </div>
+                <div class="search-suggestions" id="search-suggestions"></div>
+            </div>
+            
+            <!-- Quick Stats -->
+            <div class="glossary-stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="total-terms">150+</span>
+                    <span class="stat-label">Termes définis</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Catégories</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Apprentissage</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="quantum-dictionary">
+                <div class="floating-terms">
+                    <span class="floating-term" data-delay="0">Qubit</span>
+                    <span class="floating-term" data-delay="1">Superposition</span>
+                    <span class="floating-term" data-delay="2">Intrication</span>
+                    <span class="floating-term" data-delay="3">Décohérence</span>
+                    <span class="floating-term" data-delay="4">Algorithme</span>
+                    <span class="floating-term" data-delay="5">Mesure</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="filter-section">
+        <div class="container">
+            <h2>Explorez par Catégorie</h2>
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all" onclick="filterByCategory('all')">
+                    Tous les Termes
+                </button>
+                <button class="filter-btn" data-category="fundamentals" onclick="filterByCategory('fundamentals')">
+                    Fondamentaux
+                </button>
+                <button class="filter-btn" data-category="hardware" onclick="filterByCategory('hardware')">
+                    Matériel
+                </button>
+                <button class="filter-btn" data-category="algorithms" onclick="filterByCategory('algorithms')">
+                    Algorithmes
+                </button>
+                <button class="filter-btn" data-category="applications" onclick="filterByCategory('applications')">
+                    Applications
+                </button>
+                <button class="filter-btn" data-category="physics" onclick="filterByCategory('physics')">
+                    Physique
+                </button>
+                <button class="filter-btn" data-category="mathematics" onclick="filterByCategory('mathematics')">
+                    Mathématiques
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Glossary Content -->
+    <section class="glossary-section">
+        <div class="container">
+            <!-- Alphabet Navigation -->
+            <div class="alphabet-nav">
+                <div class="alphabet-letters">
+                    <button class="letter-btn active" data-letter="all" onclick="filterByLetter('all')">Tout</button>
+                    <button class="letter-btn" data-letter="A" onclick="filterByLetter('A')">A</button>
+                    <button class="letter-btn" data-letter="B" onclick="filterByLetter('B')">B</button>
+                    <button class="letter-btn" data-letter="C" onclick="filterByLetter('C')">C</button>
+                    <button class="letter-btn" data-letter="D" onclick="filterByLetter('D')">D</button>
+                    <button class="letter-btn" data-letter="E" onclick="filterByLetter('E')">E</button>
+                    <button class="letter-btn" data-letter="F" onclick="filterByLetter('F')">F</button>
+                    <button class="letter-btn" data-letter="G" onclick="filterByLetter('G')">G</button>
+                    <button class="letter-btn" data-letter="H" onclick="filterByLetter('H')">H</button>
+                    <button class="letter-btn" data-letter="I" onclick="filterByLetter('I')">I</button>
+                    <button class="letter-btn" data-letter="M" onclick="filterByLetter('M')">M</button>
+                    <button class="letter-btn" data-letter="O" onclick="filterByLetter('O')">O</button>
+                    <button class="letter-btn" data-letter="P" onclick="filterByLetter('P')">P</button>
+                    <button class="letter-btn" data-letter="Q" onclick="filterByLetter('Q')">Q</button>
+                    <button class="letter-btn" data-letter="S" onclick="filterByLetter('S')">S</button>
+                    <button class="letter-btn" data-letter="T" onclick="filterByLetter('T')">T</button>
+                </div>
+            </div>
+
+            <!-- Terms Grid -->
+            <div class="terms-grid" id="terms-grid">
+                <!-- Terms will be dynamically loaded here -->
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="no-results" style="display: none;">
+                <div class="no-results-icon">🔍</div>
+                <h3>Aucun terme trouvé</h3>
+                <p>Essayez de modifier votre recherche ou explorez une autre catégorie.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Term Detail Modal -->
+    <div class="term-modal" id="term-modal">
+        <div class="modal-overlay" onclick="closeTermModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeTermModal()">×</button>
+            <div class="modal-body" id="modal-body">
+                <!-- Term details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Reference Section -->
+    <section class="quick-reference-section">
+        <div class="container">
+            <h2>Référence Rapide</h2>
+            <p class="section-subtitle">Les concepts essentiels à retenir</p>
+            
+            <div class="reference-grid">
+                <div class="reference-card" data-concept="qubit">
+                    <div class="reference-icon">⚛️</div>
+                    <h3>Qubit</h3>
+                    <p>L'unité fondamentale d'information quantique, capable d'être dans une superposition d'états |0⟩ et |1⟩.</p>
+                    <button class="learn-more-btn" onclick="openTermModal('qubit')">En savoir plus</button>
+                </div>
+                
+                <div class="reference-card" data-concept="superposition">
+                    <div class="reference-icon">🌊</div>
+                    <h3>Superposition</h3>
+                    <p>Propriété quantique permettant à un système d'exister dans plusieurs états simultanément.</p>
+                    <button class="learn-more-btn" onclick="openTermModal('superposition')">En savoir plus</button>
+                </div>
+                
+                <div class="reference-card" data-concept="entanglement">
+                    <div class="reference-icon">🔗</div>
+                    <h3>Intrication</h3>
+                    <p>Corrélation quantique entre particules, indépendamment de la distance qui les sépare.</p>
+                    <button class="learn-more-btn" onclick="openTermModal('intrication')">En savoir plus</button>
+                </div>
+                
+                <div class="reference-card" data-concept="decoherence">
+                    <div class="reference-icon">⏱️</div>
+                    <h3>Décohérence</h3>
+                    <p>Perte des propriétés quantiques due à l'interaction avec l'environnement.</p>
+                    <button class="learn-more-btn" onclick="openTermModal('decoherence')">En savoir plus</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path Section -->
+    <section class="learning-path-section">
+        <div class="container">
+            <h2>Parcours d'Apprentissage</h2>
+            <p class="section-subtitle">Progressez étape par étape dans votre compréhension du quantique</p>
+            
+            <div class="learning-levels">
+                <!-- Beginner Level -->
+                <div class="level-card" data-level="beginner">
+                    <div class="level-header">
+                        <div class="level-icon">🌱</div>
+                        <h3>Débutant</h3>
+                        <div class="level-badge">15 termes</div>
+                    </div>
+                    <div class="level-content">
+                        <p>Concepts fondamentaux pour commencer votre voyage quantique</p>
+                        <div class="level-terms">
+                            <span class="term-tag">Qubit</span>
+                            <span class="term-tag">Superposition</span>
+                            <span class="term-tag">Mesure</span>
+                            <span class="term-tag">État quantique</span>
+                            <span class="term-tag">Bit classique</span>
+                        </div>
+                        <button class="level-btn" onclick="filterByLevel('beginner')">
+                            Explorer le niveau
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Intermediate Level -->
+                <div class="level-card" data-level="intermediate">
+                    <div class="level-header">
+                        <div class="level-icon">🚀</div>
+                        <h3>Intermédiaire</h3>
+                        <div class="level-badge">25 termes</div>
+                    </div>
+                    <div class="level-content">
+                        <p>Approfondissez avec les mécanismes et algorithmes quantiques</p>
+                        <div class="level-terms">
+                            <span class="term-tag">Intrication</span>
+                            <span class="term-tag">Portes quantiques</span>
+                            <span class="term-tag">Circuit quantique</span>
+                            <span class="term-tag">Algorithme de Grover</span>
+                            <span class="term-tag">Téléportation</span>
+                        </div>
+                        <button class="level-btn" onclick="filterByLevel('intermediate')">
+                            Explorer le niveau
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Advanced Level -->
+                <div class="level-card" data-level="advanced">
+                    <div class="level-header">
+                        <div class="level-icon">🎓</div>
+                        <h3>Avancé</h3>
+                        <div class="level-badge">30 termes</div>
+                    </div>
+                    <div class="level-content">
+                        <p>Maîtrisez les concepts complexes et les applications avancées</p>
+                        <div class="level-terms">
+                            <span class="term-tag">Correction d'erreurs</span>
+                            <span class="term-tag">Cryptographie quantique</span>
+                            <span class="term-tag">Simulation quantique</span>
+                            <span class="term-tag">Suprématie quantique</span>
+                            <span class="term-tag">Qubits topologiques</span>
+                        </div>
+                        <button class="level-btn" onclick="filterByLevel('advanced')">
+                            Explorer le niveau
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Continuez Votre Exploration</h2>
+                <p>Vous avez maintenant les clés pour comprendre l'univers quantique. Explorez nos autres sections pour approfondir vos connaissances.</p>
+                <div class="cta-buttons">
+                    <a href="index.html" class="cta-btn primary">
+                        Retour à l'Accueil
+                    </a>
+                    <a href="fondations.html" class="cta-btn secondary">
+                        Revoir les Fondations
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quantum Computing</h3>
+                    <p>Explorez l'univers fascinant de l'informatique quantique</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="fondations.html">Les Fondations</a></li>
+                        <li><a href="mecanique.html">La Mécanique</a></li>
+                        <li><a href="impact.html">L'Impact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="horizon.html">L'Horizon</a></li>
+                        <li><a href="glossaire.html">Glossaire</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Quantum Computing Guide. Conçu pour démystifier le quantique.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="glossaire.js"></script>
+</body>
+</html>

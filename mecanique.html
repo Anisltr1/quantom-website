@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Mécanique Quantique - Quantum Computing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mecanique.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Quantum</span>
+                <div class="logo-particle"></div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="fondations.html" class="nav-link">Les Fondations</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mecanique.html" class="nav-link active">La Mécanique</a>
+                </li>
+                <li class="nav-item">
+                    <a href="impact.html" class="nav-link">L'Impact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="horizon.html" class="nav-link">L'Horizon</a>
+                </li>
+                <li class="nav-item">
+                    <a href="glossaire.html" class="nav-link">Glossaire</a>
+                </li>
+            </ul>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Accueil</a>
+                <span class="separator">›</span>
+                <span class="current">La Mécanique</span>
+            </nav>
+            
+            <h1 class="page-title">La Mécanique Quantique</h1>
+            <p class="page-subtitle">
+                Plongez dans les mécanismes fascinants qui régissent le monde quantique. 
+                Découvrez les portes logiques, les algorithmes et les circuits qui transforment 
+                la théorie en puissance de calcul révolutionnaire.
+            </p>
+        </div>
+    </section>
+
+    <!-- Quantum Gates Section -->
+    <section class="gates-section">
+        <div class="container">
+            <h2 class="section-title">Les Portes Quantiques</h2>
+            <p class="section-subtitle">
+                Les briques élémentaires de l'informatique quantique
+            </p>
+            
+            <div class="gates-grid">
+                <!-- Pauli-X Gate -->
+                <div class="gate-card" data-gate="pauli-x">
+                    <div class="gate-header">
+                        <div class="gate-icon pauli-x-icon">X</div>
+                        <h3>Porte Pauli-X</h3>
+                    </div>
+                    <div class="gate-description">
+                        <p>Équivalent quantique du NOT classique. Fait basculer |0⟩ vers |1⟩ et vice versa.</p>
+                    </div>
+                    <div class="gate-visual">
+                        <div class="qubit-state" id="pauli-x-input">|0⟩</div>
+                        <div class="gate-symbol">X</div>
+                        <div class="qubit-state" id="pauli-x-output">|1⟩</div>
+                    </div>
+                    <button class="gate-demo-btn" onclick="demonstrateGate('pauli-x')">Démonstration</button>
+                </div>
+
+                <!-- Hadamard Gate -->
+                <div class="gate-card" data-gate="hadamard">
+                    <div class="gate-header">
+                        <div class="gate-icon hadamard-icon">H</div>
+                        <h3>Porte Hadamard</h3>
+                    </div>
+                    <div class="gate-description">
+                        <p>Crée une superposition parfaite. Transforme |0⟩ en (|0⟩ + |1⟩)/√2.</p>
+                    </div>
+                    <div class="gate-visual">
+                        <div class="qubit-state" id="hadamard-input">|0⟩</div>
+                        <div class="gate-symbol">H</div>
+                        <div class="qubit-state" id="hadamard-output">|+⟩</div>
+                    </div>
+                    <button class="gate-demo-btn" onclick="demonstrateGate('hadamard')">Démonstration</button>
+                </div>
+
+                <!-- CNOT Gate -->
+                <div class="gate-card" data-gate="cnot">
+                    <div class="gate-header">
+                        <div class="gate-icon cnot-icon">⊕</div>
+                        <h3>Porte CNOT</h3>
+                    </div>
+                    <div class="gate-description">
+                        <p>Porte à deux qubits. Inverse le qubit cible si le qubit de contrôle est |1⟩.</p>
+                    </div>
+                    <div class="gate-visual cnot-visual">
+                        <div class="qubit-line">
+                            <div class="qubit-state" id="cnot-control">|0⟩</div>
+                            <div class="control-dot">●</div>
+                            <div class="qubit-state" id="cnot-control-out">|0⟩</div>
+                        </div>
+                        <div class="qubit-line">
+                            <div class="qubit-state" id="cnot-target">|0⟩</div>
+                            <div class="target-symbol">⊕</div>
+                            <div class="qubit-state" id="cnot-target-out">|0⟩</div>
+                        </div>
+                    </div>
+                    <button class="gate-demo-btn" onclick="demonstrateGate('cnot')">Démonstration</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Circuit Builder Section -->
+    <section class="circuit-section">
+        <div class="container">
+            <h2 class="section-title">Constructeur de Circuit</h2>
+            <p class="section-subtitle">
+                Créez votre propre circuit quantique en glissant-déposant des portes
+            </p>
+            
+            <div class="circuit-builder">
+                <div class="gates-palette">
+                    <h3>Palette de Portes</h3>
+                    <div class="palette-gates">
+                        <div class="palette-gate" draggable="true" data-gate-type="H">H</div>
+                        <div class="palette-gate" draggable="true" data-gate-type="X">X</div>
+                        <div class="palette-gate" draggable="true" data-gate-type="Y">Y</div>
+                        <div class="palette-gate" draggable="true" data-gate-type="Z">Z</div>
+                        <div class="palette-gate" draggable="true" data-gate-type="CNOT">CNOT</div>
+                    </div>
+                </div>
+                
+                <div class="circuit-canvas">
+                    <div class="circuit-header">
+                        <h3>Circuit Quantique</h3>
+                        <div class="circuit-controls">
+                            <button id="run-circuit" class="run-btn">Exécuter</button>
+                            <button id="clear-circuit" class="clear-btn">Effacer</button>
+                        </div>
+                    </div>
+                    
+                    <div class="circuit-grid">
+                        <div class="qubit-line" data-qubit="0">
+                            <div class="qubit-label">|q₀⟩</div>
+                            <div class="circuit-wire">
+                                <div class="gate-slot" data-position="0"></div>
+                                <div class="gate-slot" data-position="1"></div>
+                                <div class="gate-slot" data-position="2"></div>
+                                <div class="gate-slot" data-position="3"></div>
+                                <div class="gate-slot" data-position="4"></div>
+                            </div>
+                            <div class="measurement-box">📊</div>
+                        </div>
+                        
+                        <div class="qubit-line" data-qubit="1">
+                            <div class="qubit-label">|q₁⟩</div>
+                            <div class="circuit-wire">
+                                <div class="gate-slot" data-position="0"></div>
+                                <div class="gate-slot" data-position="1"></div>
+                                <div class="gate-slot" data-position="2"></div>
+                                <div class="gate-slot" data-position="3"></div>
+                                <div class="gate-slot" data-position="4"></div>
+                            </div>
+                            <div class="measurement-box">📊</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="circuit-results">
+                    <h3>Résultats</h3>
+                    <div class="state-vector">
+                        <div class="state-component">
+                            <span class="amplitude">1.0</span>
+                            <span class="basis-state">|00⟩</span>
+                        </div>
+                    </div>
+                    <div class="probability-chart">
+                        <canvas id="probability-canvas" width="300" height="200"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Algorithms Section -->
+    <section class="algorithms-section">
+        <div class="container">
+            <h2 class="section-title">Algorithmes Quantiques Célèbres</h2>
+            <p class="section-subtitle">
+                Les algorithmes qui révolutionnent l'informatique
+            </p>
+            
+            <div class="algorithms-grid">
+                <!-- Grover's Algorithm -->
+                <div class="algorithm-card">
+                    <div class="algorithm-header">
+                        <div class="algorithm-icon grover-icon">🔍</div>
+                        <h3>Algorithme de Grover</h3>
+                        <span class="complexity">O(√N)</span>
+                    </div>
+                    <div class="algorithm-description">
+                        <p><strong>Problème :</strong> Recherche dans une base de données non triée</p>
+                        <p><strong>Avantage :</strong> Accélération quadratique par rapport aux algorithmes classiques</p>
+                        <p><strong>Application :</strong> Optimisation, cryptanalyse</p>
+                    </div>
+                    <div class="algorithm-demo">
+                        <div class="search-space">
+                            <div class="search-items">
+                                <div class="search-item" data-target="false">📄</div>
+                                <div class="search-item" data-target="false">📄</div>
+                                <div class="search-item" data-target="true">⭐</div>
+                                <div class="search-item" data-target="false">📄</div>
+                            </div>
+                        </div>
+                        <button class="demo-btn" onclick="demonstrateGrover()">Démonstration</button>
+                        <div class="demo-result" id="grover-result"></div>
+                    </div>
+                </div>
+
+                <!-- Shor's Algorithm -->
+                <div class="algorithm-card">
+                    <div class="algorithm-header">
+                        <div class="algorithm-icon shor-icon">🔐</div>
+                        <h3>Algorithme de Shor</h3>
+                        <span class="complexity">O((log N)³)</span>
+                    </div>
+                    <div class="algorithm-description">
+                        <p><strong>Problème :</strong> Factorisation d'entiers</p>
+                        <p><strong>Avantage :</strong> Exponentiel par rapport aux méthodes classiques</p>
+                        <p><strong>Impact :</strong> Menace pour la cryptographie RSA</p>
+                    </div>
+                    <div class="algorithm-demo">
+                        <div class="factorization-demo">
+                            <div class="number-input">
+                                <label>Nombre à factoriser :</label>
+                                <input type="number" id="shor-input" value="15" min="4" max="99">
+                            </div>
+                            <div class="factorization-steps">
+                                <div class="step">1. Préparation quantique</div>
+                                <div class="step">2. Transformation de Fourier</div>
+                                <div class="step">3. Mesure et calcul classique</div>
+                            </div>
+                        </div>
+                        <button class="demo-btn" onclick="demonstrateShor()">Factoriser</button>
+                        <div class="demo-result" id="shor-result"></div>
+                    </div>
+                </div>
+
+                <!-- Quantum Teleportation -->
+                <div class="algorithm-card">
+                    <div class="algorithm-header">
+                        <div class="algorithm-icon teleport-icon">🌀</div>
+                        <h3>Téléportation Quantique</h3>
+                        <span class="complexity">O(1)</span>
+                    </div>
+                    <div class="algorithm-description">
+                        <p><strong>Problème :</strong> Transfert d'état quantique</p>
+                        <p><strong>Principe :</strong> Utilise l'intrication et la mesure</p>
+                        <p><strong>Application :</strong> Communication quantique sécurisée</p>
+                    </div>
+                    <div class="algorithm-demo">
+                        <div class="teleportation-visual">
+                            <div class="qubit-source">
+                                <div class="qubit-display" id="source-qubit">|ψ⟩</div>
+                                <span>Alice</span>
+                            </div>
+                            <div class="entangled-pair">
+                                <div class="entanglement-line"></div>
+                                <span>Paire intriquée</span>
+                            </div>
+                            <div class="qubit-destination">
+                                <div class="qubit-display" id="dest-qubit">|0⟩</div>
+                                <span>Bob</span>
+                            </div>
+                        </div>
+                        <button class="demo-btn" onclick="demonstrateTeleportation()">Téléporter</button>
+                        <div class="demo-result" id="teleport-result"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Section -->
+    <section class="next-section">
+        <div class="container">
+            <div class="next-card">
+                <h3>Prêt à découvrir l'impact ?</h3>
+                <p>
+                    Maintenant que vous maîtrisez la mécanique quantique, explorons comment 
+                    ces concepts révolutionnent notre monde et transforment l'avenir de la technologie.
+                </p>
+                <a href="impact.html" class="next-button">
+                    Découvrir l'Impact
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quantum Computing</h3>
+                    <p>Explorez l'avenir de l'informatique</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="fondations.html">Les Fondations</a></li>
+                        <li><a href="mecanique.html">La Mécanique</a></li>
+                        <li><a href="impact.html">L'Impact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="glossaire.html">Glossaire</a></li>
+                        <li><a href="#references">Références</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Quantum Computing Guide. Conçu pour démystifier le quantique.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="mecanique.js"></script>
+</body>
+</html>

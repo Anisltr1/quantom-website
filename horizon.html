@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Horizon - Quantum Computing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="horizon.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Quantum</span>
+                <div class="logo-particle"></div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="fondations.html" class="nav-link">Les Fondations</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mecanique.html" class="nav-link">La Mécanique</a>
+                </li>
+                <li class="nav-item">
+                    <a href="impact.html" class="nav-link">L'Impact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="horizon.html" class="nav-link active">L'Horizon</a>
+                </li>
+                <li class="nav-item">
+                    <a href="glossaire.html" class="nav-link">Glossaire</a>
+                </li>
+            </ul>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">L'Horizon Quantique</h1>
+            <p class="hero-subtitle">
+                Explorez les frontières de l'informatique quantique et découvrez 
+                les défis fascinants qui nous attendent dans cette révolution technologique.
+            </p>
+            <div class="horizon-metrics">
+                <div class="metric-item">
+                    <span class="metric-number">2030</span>
+                    <span class="metric-label">Ordinateurs quantiques pratiques</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-number">1M</span>
+                    <span class="metric-label">Qubits logiques</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-number">∞</span>
+                    <span class="metric-label">Possibilités futures</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="quantum-horizon">
+                <div class="horizon-ring" data-layer="1"></div>
+                <div class="horizon-ring" data-layer="2"></div>
+                <div class="horizon-ring" data-layer="3"></div>
+                <div class="horizon-center">
+                    <div class="quantum-core"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Technologies Section -->
+    <section class="future-tech-section">
+        <div class="container">
+            <h2 class="section-title">Technologies Émergentes</h2>
+            <p class="section-subtitle">
+                Les innovations qui définiront l'avenir de l'informatique quantique
+            </p>
+            
+            <div class="tech-grid">
+                <!-- Quantum Internet -->
+                <div class="tech-card" data-tech="quantum-internet">
+                    <div class="tech-icon">🌐</div>
+                    <h3>Internet Quantique</h3>
+                    <p>Un réseau global de communication quantique ultra-sécurisé</p>
+                    <div class="tech-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 25%"></div>
+                        </div>
+                        <span class="progress-label">25% - Recherche avancée</span>
+                    </div>
+                    <button class="explore-tech-btn" onclick="exploreTechnology('quantum-internet')">
+                        Explorer
+                    </button>
+                </div>
+
+                <!-- Quantum AI -->
+                <div class="tech-card" data-tech="quantum-ai">
+                    <div class="tech-icon">🧠</div>
+                    <h3>IA Quantique</h3>
+                    <p>Intelligence artificielle amplifiée par la puissance quantique</p>
+                    <div class="tech-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-label">40% - Prototypes fonctionnels</span>
+                    </div>
+                    <button class="explore-tech-btn" onclick="exploreTechnology('quantum-ai')">
+                        Explorer
+                    </button>
+                </div>
+
+                <!-- Quantum Sensors -->
+                <div class="tech-card" data-tech="quantum-sensors">
+                    <div class="tech-icon">📡</div>
+                    <h3>Capteurs Quantiques</h3>
+                    <p>Détection ultra-précise pour la médecine et la science</p>
+                    <div class="tech-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%"></div>
+                        </div>
+                        <span class="progress-label">60% - Applications commerciales</span>
+                    </div>
+                    <button class="explore-tech-btn" onclick="exploreTechnology('quantum-sensors')">
+                        Explorer
+                    </button>
+                </div>
+
+                <!-- Quantum Simulation -->
+                <div class="tech-card" data-tech="quantum-simulation">
+                    <div class="tech-icon">⚛️</div>
+                    <h3>Simulation Quantique</h3>
+                    <p>Modélisation précise de systèmes complexes</p>
+                    <div class="tech-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 50%"></div>
+                        </div>
+                        <span class="progress-label">50% - Déploiement initial</span>
+                    </div>
+                    <button class="explore-tech-btn" onclick="exploreTechnology('quantum-simulation')">
+                        Explorer
+                    </button>
+                </div>
+
+                <!-- Topological Qubits -->
+                <div class="tech-card" data-tech="topological-qubits">
+                    <div class="tech-icon">🔗</div>
+                    <h3>Qubits Topologiques</h3>
+                    <p>Qubits ultra-stables résistants aux erreurs</p>
+                    <div class="tech-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 20%"></div>
+                        </div>
+                        <span class="progress-label">20% - Recherche fondamentale</span>
+                    </div>
+                    <button class="explore-tech-btn" onclick="exploreTechnology('topological-qubits')">
+                        Explorer
+                    </button>
+                </div>
+
+                <!-- Quantum Cloud -->
+                <div class="tech-card" data-tech="quantum-cloud">
+                    <div class="tech-icon">☁️</div>
+                    <h3>Cloud Quantique</h3>
+                    <p>Accès démocratisé à la puissance quantique</p>
+                    <div class="tech-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%"></div>
+                        </div>
+                        <span class="progress-label">70% - Services disponibles</span>
+                    </div>
+                    <button class="explore-tech-btn" onclick="exploreTechnology('quantum-cloud')">
+                        Explorer
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Deep Dive -->
+    <section class="tech-deep-dive">
+        <div class="container">
+            <div class="dive-content" id="tech-dive-content" style="display: none;">
+                <!-- Content will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Section -->
+    <section class="challenges-section">
+        <div class="container">
+            <h2 class="section-title">Défis à Surmonter</h2>
+            <p class="section-subtitle">
+                Les obstacles techniques et scientifiques sur le chemin de la révolution quantique
+            </p>
+            
+            <div class="challenges-grid">
+                <!-- Decoherence -->
+                <div class="challenge-card" data-difficulty="high">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">⏱️</div>
+                        <h3>Décohérence Quantique</h3>
+                        <div class="difficulty-badge high">Très Difficile</div>
+                    </div>
+                    <div class="challenge-content">
+                        <p>Les états quantiques sont extrêmement fragiles et se dégradent rapidement au contact de l'environnement.</p>
+                        <div class="challenge-stats">
+                            <div class="stat">
+                                <span class="stat-label">Temps de cohérence actuel</span>
+                                <span class="stat-value">~100 μs</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Objectif nécessaire</span>
+                                <span class="stat-value">>1 ms</span>
+                            </div>
+                        </div>
+                        <div class="progress-indicator">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%"></div>
+                            </div>
+                            <span class="progress-text">30% résolu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Error Correction -->
+                <div class="challenge-card" data-difficulty="high">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">🔧</div>
+                        <h3>Correction d'Erreurs</h3>
+                        <div class="difficulty-badge high">Très Difficile</div>
+                    </div>
+                    <div class="challenge-content">
+                        <p>Développer des codes de correction d'erreurs quantiques efficaces pour des calculs fiables.</p>
+                        <div class="challenge-stats">
+                            <div class="stat">
+                                <span class="stat-label">Qubits physiques nécessaires</span>
+                                <span class="stat-value">1000:1</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Objectif d'efficacité</span>
+                                <span class="stat-value">10:1</span>
+                            </div>
+                        </div>
+                        <div class="progress-indicator">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 25%"></div>
+                            </div>
+                            <span class="progress-text">25% résolu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scalability -->
+                <div class="challenge-card" data-difficulty="medium">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">📈</div>
+                        <h3>Passage à l'Échelle</h3>
+                        <div class="difficulty-badge medium">Difficile</div>
+                    </div>
+                    <div class="challenge-content">
+                        <p>Construire des systèmes quantiques avec des millions de qubits interconnectés.</p>
+                        <div class="challenge-stats">
+                            <div class="stat">
+                                <span class="stat-label">Qubits actuels (max)</span>
+                                <span class="stat-value">~1000</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Objectif à long terme</span>
+                                <span class="stat-value">1M+</span>
+                            </div>
+                        </div>
+                        <div class="progress-indicator">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                            <span class="progress-text">45% résolu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="challenge-card" data-difficulty="medium">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">💻</div>
+                        <h3>Programmation Quantique</h3>
+                        <div class="difficulty-badge medium">Difficile</div>
+                    </div>
+                    <div class="challenge-content">
+                        <p>Développer des langages et outils de programmation intuitifs pour les développeurs.</p>
+                        <div class="challenge-stats">
+                            <div class="stat">
+                                <span class="stat-label">Langages disponibles</span>
+                                <span class="stat-value">~10</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Adoption développeurs</span>
+                                <span class="stat-value">5%</span>
+                            </div>
+                        </div>
+                        <div class="progress-indicator">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%"></div>
+                            </div>
+                            <span class="progress-text">60% résolu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="roadmap-section">
+        <div class="container">
+            <h2 class="section-title">Feuille de Route Quantique</h2>
+            <p class="section-subtitle">
+                Les étapes clés vers l'avenir quantique
+            </p>
+            
+            <div class="roadmap-timeline">
+                <div class="timeline-track"></div>
+                
+                <!-- 2024-2025 -->
+                <div class="roadmap-milestone" data-year="2024-2025">
+                    <div class="milestone-marker current"></div>
+                    <div class="milestone-content">
+                        <h3>Amélioration de la Stabilité</h3>
+                        <p>Augmentation des temps de cohérence et réduction des erreurs</p>
+                        <ul class="milestone-goals">
+                            <li>Qubits avec >1ms de cohérence</li>
+                            <li>Systèmes de 1000+ qubits</li>
+                            <li>Premières corrections d'erreurs pratiques</li>
+                        </ul>
+                        <div class="milestone-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                            <span>75% accompli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2026-2028 -->
+                <div class="roadmap-milestone" data-year="2026-2028">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-content">
+                        <h3>Applications Pratiques</h3>
+                        <p>Premiers avantages quantiques dans des domaines spécifiques</p>
+                        <ul class="milestone-goals">
+                            <li>Optimisation financière quantique</li>
+                            <li>Simulation moléculaire avancée</li>
+                            <li>Cryptographie quantique commerciale</li>
+                        </ul>
+                        <div class="milestone-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%"></div>
+                            </div>
+                            <span>40% accompli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2029-2032 -->
+                <div class="roadmap-milestone" data-year="2029-2032">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-content">
+                        <h3>Révolution Industrielle</h3>
+                        <p>Adoption massive et transformation des industries</p>
+                        <ul class="milestone-goals">
+                            <li>Ordinateurs quantiques tolérants aux pannes</li>
+                            <li>IA quantique générale</li>
+                            <li>Internet quantique régional</li>
+                        </ul>
+                        <div class="milestone-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 15%"></div>
+                            </div>
+                            <span>15% accompli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2033+ -->
+                <div class="roadmap-milestone" data-year="2033+">
+                    <div class="milestone-marker future"></div>
+                    <div class="milestone-content">
+                        <h3>Ère Quantique</h3>
+                        <p>Intégration complète dans la société numérique</p>
+                        <ul class="milestone-goals">
+                            <li>Internet quantique global</li>
+                            <li>Simulation de systèmes complexes</li>
+                            <li>Nouvelles découvertes scientifiques</li>
+                        </ul>
+                        <div class="milestone-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 5%"></div>
+                            </div>
+                            <span>5% accompli</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Areas Section -->
+    <section class="research-section">
+        <div class="container">
+            <h2 class="section-title">Domaines de Recherche Actifs</h2>
+            <p class="section-subtitle">
+                Les fronts de recherche qui façonnent l'avenir quantique
+            </p>
+            
+            <div class="research-grid">
+                <div class="research-card" data-field="materials">
+                    <div class="research-icon">🔬</div>
+                    <h3>Nouveaux Matériaux</h3>
+                    <p>Recherche de matériaux supraconducteurs et topologiques pour des qubits plus stables.</p>
+                    <div class="research-metrics">
+                        <span class="metric">50+ laboratoires</span>
+                        <span class="metric">$2B investis</span>
+                    </div>
+                </div>
+
+                <div class="research-card" data-field="algorithms">
+                    <div class="research-icon">🧮</div>
+                    <h3>Algorithmes Quantiques</h3>
+                    <p>Développement de nouveaux algorithmes exploitant l'avantage quantique.</p>
+                    <div class="research-metrics">
+                        <span class="metric">100+ algorithmes</span>
+                        <span class="metric">Croissance exponentielle</span>
+                    </div>
+                </div>
+
+                <div class="research-card" data-field="networking">
+                    <div class="research-icon">🌐</div>
+                    <h3>Réseaux Quantiques</h3>
+                    <p>Construction de l'infrastructure pour l'internet quantique du futur.</p>
+                    <div class="research-metrics">
+                        <span class="metric">10+ réseaux pilotes</span>
+                        <span class="metric">1000km+ testés</span>
+                    </div>
+                </div>
+
+                <div class="research-card" data-field="software">
+                    <div class="research-icon">⚙️</div>
+                    <h3>Logiciels Quantiques</h3>
+                    <p>Outils de développement et plateformes pour démocratiser l'accès.</p>
+                    <div class="research-metrics">
+                        <span class="metric">20+ plateformes</span>
+                        <span class="metric">Open source</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Rejoignez la Révolution Quantique</h2>
+                <p>L'avenir quantique se construit aujourd'hui. Découvrez comment vous pouvez contribuer à cette transformation technologique.</p>
+                <div class="cta-buttons">
+                    <a href="glossaire.html" class="cta-btn primary">
+                        Approfondir vos Connaissances
+                    </a>
+                    <a href="index.html" class="cta-btn secondary">
+                        Retour à l'Accueil
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quantum Computing</h3>
+                    <p>Explorez l'univers fascinant de l'informatique quantique</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="fondations.html">Les Fondations</a></li>
+                        <li><a href="mecanique.html">La Mécanique</a></li>
+                        <li><a href="impact.html">L'Impact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="horizon.html">L'Horizon</a></li>
+                        <li><a href="glossaire.html">Glossaire</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Quantum Computing Guide. Conçu pour démystifier le quantique.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="horizon.js"></script>
+</body>
+</html>

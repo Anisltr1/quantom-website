@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Fondations - Informatique Quantique</title>
+    <meta name="description" content="Découvrez les concepts fondamentaux de l'informatique quantique : qubits, superposition, intrication et mesure quantique expliqués simplement.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="fondations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="quantum-symbol">⚛</span>
+                <span class="logo-text">Quantum</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="fondations.html" class="nav-link active">Les Fondations</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mecanique.html" class="nav-link">La Mécanique</a>
+                </li>
+                <li class="nav-item">
+                    <a href="impact.html" class="nav-link">L'Impact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="horizon.html" class="nav-link">L'Horizon</a>
+                </li>
+                <li class="nav-item">
+                    <a href="glossaire.html" class="nav-link">Glossaire</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Accueil</a>
+                <span class="separator">→</span>
+                <span class="current">Les Fondations</span>
+            </div>
+            <h1 class="page-title">Les Nouveaux Principes du Calcul</h1>
+            <p class="page-subtitle">
+                Découvrez les concepts révolutionnaires qui transforment notre façon de traiter l'information
+            </p>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section class="comparison-table-section">
+        <div class="container">
+            <h2 class="section-title">L'Ancienne vs. La Nouvelle École</h2>
+            <div class="comparison-table">
+                <div class="table-header">
+                    <div class="header-cell classical">
+                        <h3>Informatique Classique</h3>
+                        <div class="header-icon classical-icon"></div>
+                    </div>
+                    <div class="header-cell quantum">
+                        <h3>Informatique Quantique</h3>
+                        <div class="header-icon quantum-icon"></div>
+                    </div>
+                </div>
+                
+                <div class="table-row">
+                    <div class="row-label">Unité de base</div>
+                    <div class="cell classical">
+                        <strong>Bit</strong>
+                        <p>L'unité fondamentale d'information</p>
+                    </div>
+                    <div class="cell quantum">
+                        <strong>Qubit</strong>
+                        <p>L'unité quantique d'information</p>
+                    </div>
+                </div>
+                
+                <div class="table-row">
+                    <div class="row-label">Valeurs possibles</div>
+                    <div class="cell classical">
+                        <strong>0 OU 1</strong>
+                        <p>Binaire - un seul état à la fois</p>
+                    </div>
+                    <div class="cell quantum">
+                        <strong>0, 1, ET les deux</strong>
+                        <p>Superposition - plusieurs états simultanés</p>
+                    </div>
+                </div>
+                
+                <div class="table-row">
+                    <div class="row-label">Points forts</div>
+                    <div class="cell classical">
+                        <strong>Tâches séquentielles</strong>
+                        <p>Stockage de données, calculs précis</p>
+                    </div>
+                    <div class="cell quantum">
+                        <strong>Problèmes complexes</strong>
+                        <p>Simulation, optimisation, cryptographie</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Concepts Section -->
+    <section class="concepts-section">
+        <div class="container">
+            <h2 class="section-title">Les 3 Concepts Fondamentaux</h2>
+            <p class="section-description">
+                Explorez les principes qui rendent l'informatique quantique si puissante
+            </p>
+            
+            <div class="tabs-container">
+                <div class="tabs-nav">
+                    <button class="tab-button active" data-tab="superposition">
+                        <span class="tab-icon superposition-tab-icon"></span>
+                        <span class="tab-text">La Superposition</span>
+                    </button>
+                    <button class="tab-button" data-tab="intrication">
+                        <span class="tab-icon intrication-tab-icon"></span>
+                        <span class="tab-text">L'Intrication</span>
+                    </button>
+                    <button class="tab-button" data-tab="mesure">
+                        <span class="tab-icon mesure-tab-icon"></span>
+                        <span class="tab-text">La Mesure</span>
+                    </button>
+                </div>
+                
+                <div class="tabs-content">
+                    <!-- Superposition Tab -->
+                    <div class="tab-panel active" id="superposition">
+                        <div class="concept-layout">
+                            <div class="concept-text">
+                                <h3>Penser en parallèle</h3>
+                                <div class="concept-analogy">
+                                    <h4>L'Analogie de la Pièce</h4>
+                                    <p>
+                                        Ce n'est pas pile ou face, c'est <strong>les deux</strong>. Imaginez une pièce de monnaie qui tourne. 
+                                        Tant que vous ne la regardez pas, elle est à la fois pile et face. Un qubit fait de même.
+                                    </p>
+                                </div>
+                                
+                                <div class="concept-explanation">
+                                    <h4>La Puissance du Parallélisme</h4>
+                                    <p>
+                                        Un ordinateur avec 3 qubits peut tester <strong>8 (2³) combinaisons</strong> en un seul coup, 
+                                        là où un ordinateur classique doit faire 8 calculs séparés.
+                                    </p>
+                                    
+                                    <div class="power-demonstration">
+                                        <div class="qubit-count">
+                                            <label for="qubit-slider">Nombre de qubits :</label>
+                                            <input type="range" id="qubit-slider" min="1" max="10" value="3">
+                                            <span id="qubit-value">3</span>
+                                        </div>
+                                        <div class="calculation-result">
+                                            <span>Combinaisons possibles : </span>
+                                            <span id="combinations-count" class="highlight">8</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="concept-visual">
+                                <div class="spinning-coin-container">
+                                    <div class="spinning-coin" id="spinning-coin">
+                                        <div class="coin-side heads">PILE</div>
+                                        <div class="coin-side tails">FACE</div>
+                                    </div>
+                                    <p class="visual-caption">Une pièce en superposition</p>
+                                    <button class="measure-button" id="measure-coin">Mesurer l'état</button>
+                                    <div class="measurement-result" id="coin-result"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Intrication Tab -->
+                    <div class="tab-panel" id="intrication">
+                        <div class="concept-layout">
+                            <div class="concept-text">
+                                <h3>La Connexion 'Fantôme'</h3>
+                                <div class="concept-analogy">
+                                    <h4>L'Action Étrange à Distance</h4>
+                                    <p>
+                                        Albert Einstein l'appelait <em>"l'action étrange à distance"</em>. Prenez deux qubits et 
+                                        'intriquez-les'. Ils sont désormais jumeaux, parfaitement liés.
+                                    </p>
+                                </div>
+                                
+                                <div class="concept-explanation">
+                                    <h4>La Synchronisation Instantanée</h4>
+                                    <p>
+                                        Mesurez l'état du premier (disons '0'), vous saurez <strong>instantanément</strong> que l'autre est '1', 
+                                        même s'il est à l'autre bout de la galaxie ! Cette connexion permet aux qubits de coordonner 
+                                        leurs calculs complexes.
+                                    </p>
+                                    
+                                    <div class="intrication-facts">
+                                        <div class="fact">
+                                            <span class="fact-icon">⚡</span>
+                                            <span>Connexion instantanée</span>
+                                        </div>
+                                        <div class="fact">
+                                            <span class="fact-icon">🌌</span>
+                                            <span>Distance illimitée</span>
+                                        </div>
+                                        <div class="fact">
+                                            <span class="fact-icon">🔗</span>
+                                            <span>Lien indestructible</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="concept-visual">
+                                <div class="entangled-particles">
+                                    <div class="particle particle-a" id="particle-a">
+                                        <div class="particle-core"></div>
+                                        <div class="particle-label">Qubit A</div>
+                                        <div class="particle-state" id="state-a">?</div>
+                                    </div>
+                                    
+                                    <div class="entanglement-connection">
+                                        <div class="connection-line"></div>
+                                        <div class="energy-pulse"></div>
+                                    </div>
+                                    
+                                    <div class="particle particle-b" id="particle-b">
+                                        <div class="particle-core"></div>
+                                        <div class="particle-label">Qubit B</div>
+                                        <div class="particle-state" id="state-b">?</div>
+                                    </div>
+                                </div>
+                                
+                                <p class="visual-caption">Deux qubits intriqués</p>
+                                <button class="measure-button" id="measure-entangled">Mesurer le Qubit A</button>
+                                <div class="measurement-result" id="entanglement-result"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Mesure Tab -->
+                    <div class="tab-panel" id="mesure">
+                        <div class="concept-layout">
+                            <div class="concept-text">
+                                <h3>L'effondrement de la réalité</h3>
+                                <div class="concept-analogy">
+                                    <h4>Le Paradoxe de l'Observation</h4>
+                                    <p>
+                                        C'est le paradoxe. Pour obtenir une réponse, il faut <strong>'regarder'</strong> le qubit. 
+                                        Mais l'acte de mesurer force la pièce qui tourne (la superposition) à s'arrêter sur pile ou face.
+                                    </p>
+                                </div>
+                                
+                                <div class="concept-explanation">
+                                    <h4>L'Art des Algorithmes Quantiques</h4>
+                                    <p>
+                                        L'état quantique <em>'s'effondre'</em> en un résultat classique (0 ou 1). Tout l'art des 
+                                        algorithmes quantiques est de manipuler les probabilités pour que la bonne réponse ait 
+                                        le plus de chances d'apparaître lors de la mesure.
+                                    </p>
+                                    
+                                    <div class="probability-explanation">
+                                        <h5>Manipulation des Probabilités</h5>
+                                        <div class="probability-bars">
+                                            <div class="prob-bar">
+                                                <span class="prob-label">Mauvaise réponse</span>
+                                                <div class="prob-visual bad">
+                                                    <div class="prob-fill" style="width: 20%"></div>
+                                                </div>
+                                                <span class="prob-value">20%</span>
+                                            </div>
+                                            <div class="prob-bar">
+                                                <span class="prob-label">Bonne réponse</span>
+                                                <div class="prob-visual good">
+                                                    <div class="prob-fill" style="width: 80%"></div>
+                                                </div>
+                                                <span class="prob-value">80%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="concept-visual">
+                                <div class="measurement-demo">
+                                    <div class="quantum-state" id="quantum-state">
+                                        <div class="state-cloud">
+                                            <div class="probability-wave"></div>
+                                            <div class="state-label">État Quantique</div>
+                                            <div class="superposition-indicator">0 + 1</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="measurement-arrow">
+                                        <span>Mesure</span>
+                                        <div class="arrow">↓</div>
+                                    </div>
+                                    
+                                    <div class="classical-result" id="classical-result">
+                                        <div class="result-display">
+                                            <div class="result-value" id="measured-value">?</div>
+                                            <div class="result-label">Résultat Classique</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button class="measure-button" id="perform-measurement">Effectuer une Mesure</button>
+                                <div class="measurement-history" id="measurement-history">
+                                    <h5>Historique des mesures :</h5>
+                                    <div class="history-list" id="history-list"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation to Next Section -->
+    <section class="next-section">
+        <div class="container">
+            <div class="next-card">
+                <h3>Prêt pour la suite ?</h3>
+                <p>Maintenant que vous maîtrisez les fondations, découvrez comment ces principes s'assemblent pour créer des algorithmes révolutionnaires.</p>
+                <a href="mecanique.html" class="next-button">
+                    <span>Explorer la Mécanique</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quantum</h4>
+                    <p>Votre guide vers l'informatique quantique</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="fondations.html">Les Fondations</a></li>
+                        <li><a href="mecanique.html">La Mécanique</a></li>
+                        <li><a href="impact.html">L'Impact</a></li>
+                        <li><a href="horizon.html">L'Horizon</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="glossaire.html">Glossaire</a></li>
+                        <li><a href="#actualites">Actualités</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Quantum. Une expérience éducative immersive.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="fondations.js"></script>
+</body>
+</html>

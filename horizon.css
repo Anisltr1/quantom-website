@@ -1,0 +1,849 @@
+/* Horizon Page Specific Styles */
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    z-index: 2;
+    padding: 2rem;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #64ffda, #1de9b6, #00bcd4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1.5rem;
+    animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    0% { filter: drop-shadow(0 0 10px rgba(100, 255, 218, 0.3)); }
+    100% { filter: drop-shadow(0 0 20px rgba(100, 255, 218, 0.6)); }
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: #b0bec5;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    max-width: 600px;
+}
+
+.horizon-metrics {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.metric-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.metric-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #64ffda;
+    margin-bottom: 0.5rem;
+    animation: metricPulse 2s ease-in-out infinite;
+}
+
+.metric-label {
+    font-size: 0.9rem;
+    color: #90a4ae;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@keyframes metricPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Hero Visual */
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.quantum-horizon {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.horizon-ring {
+    position: absolute;
+    border: 2px solid rgba(100, 255, 218, 0.3);
+    border-radius: 50%;
+    animation: horizonRotate 20s linear infinite;
+}
+
+.horizon-ring[data-layer="1"] {
+    width: 300px;
+    height: 300px;
+    border-color: rgba(100, 255, 218, 0.4);
+    animation-duration: 15s;
+}
+
+.horizon-ring[data-layer="2"] {
+    width: 200px;
+    height: 200px;
+    border-color: rgba(29, 233, 182, 0.4);
+    animation-duration: 25s;
+    animation-direction: reverse;
+}
+
+.horizon-ring[data-layer="3"] {
+    width: 100px;
+    height: 100px;
+    border-color: rgba(0, 188, 212, 0.4);
+    animation-duration: 30s;
+}
+
+@keyframes horizonRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.horizon-center {
+    position: relative;
+    z-index: 2;
+}
+
+.quantum-core {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, #64ffda, #1de9b6);
+    border-radius: 50%;
+    animation: coreGlow 2s ease-in-out infinite alternate;
+    box-shadow: 0 0 30px rgba(100, 255, 218, 0.6);
+}
+
+@keyframes coreGlow {
+    0% { 
+        transform: scale(1);
+        box-shadow: 0 0 30px rgba(100, 255, 218, 0.6);
+    }
+    100% { 
+        transform: scale(1.1);
+        box-shadow: 0 0 50px rgba(100, 255, 218, 0.8);
+    }
+}
+
+/* Future Technologies Section */
+.future-tech-section {
+    padding: 6rem 0;
+    background: linear-gradient(180deg, #0a0a0a 0%, #1a1a2e 100%);
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.tech-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(100, 255, 218, 0.2);
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.tech-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(100, 255, 218, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.tech-card:hover::before {
+    left: 100%;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(100, 255, 218, 0.4);
+    box-shadow: 0 10px 30px rgba(100, 255, 218, 0.2);
+}
+
+.tech-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.tech-card h3 {
+    color: #64ffda;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.tech-card p {
+    color: #b0bec5;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.tech-progress {
+    margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #64ffda, #1de9b6);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+    animation: progressGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes progressGlow {
+    0% { box-shadow: 0 0 5px rgba(100, 255, 218, 0.3); }
+    100% { box-shadow: 0 0 15px rgba(100, 255, 218, 0.6); }
+}
+
+.progress-label {
+    font-size: 0.9rem;
+    color: #90a4ae;
+}
+
+.explore-tech-btn {
+    background: linear-gradient(135deg, #64ffda, #1de9b6);
+    color: #0a0a0a;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.explore-tech-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(100, 255, 218, 0.4);
+}
+
+/* Technology Deep Dive */
+.tech-deep-dive {
+    padding: 4rem 0;
+    background: rgba(255, 255, 255, 0.02);
+    border-top: 1px solid rgba(100, 255, 218, 0.1);
+    border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+}
+
+.dive-content {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 3rem;
+    border: 1px solid rgba(100, 255, 218, 0.2);
+}
+
+.dive-content h3 {
+    color: #64ffda;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.dive-content p {
+    color: #b0bec5;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.dive-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.dive-feature {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid rgba(100, 255, 218, 0.1);
+}
+
+.dive-feature h4 {
+    color: #1de9b6;
+    margin-bottom: 0.5rem;
+}
+
+.dive-feature p {
+    color: #90a4ae;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Challenges Section */
+.challenges-section {
+    padding: 6rem 0;
+    background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.challenges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.challenge-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.challenge-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.challenge-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.challenge-icon {
+    font-size: 2.5rem;
+}
+
+.challenge-header h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin: 0;
+    flex: 1;
+}
+
+.difficulty-badge {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.difficulty-badge.high {
+    background: rgba(244, 67, 54, 0.2);
+    color: #f44336;
+    border: 1px solid rgba(244, 67, 54, 0.3);
+}
+
+.difficulty-badge.medium {
+    background: rgba(255, 152, 0, 0.2);
+    color: #ff9800;
+    border: 1px solid rgba(255, 152, 0, 0.3);
+}
+
+.challenge-content p {
+    color: #b0bec5;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.challenge-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #90a4ae;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-value {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #64ffda;
+}
+
+.progress-indicator {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.progress-indicator .progress-bar {
+    flex: 1;
+}
+
+.progress-text {
+    font-size: 0.9rem;
+    color: #90a4ae;
+    white-space: nowrap;
+}
+
+/* Roadmap Section */
+.roadmap-section {
+    padding: 6rem 0;
+    background: linear-gradient(180deg, #0a0a0a 0%, #1a1a2e 100%);
+}
+
+.roadmap-timeline {
+    position: relative;
+    margin-top: 4rem;
+}
+
+.timeline-track {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, #64ffda, #1de9b6, #00bcd4);
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.roadmap-milestone {
+    position: relative;
+    margin-bottom: 4rem;
+    display: flex;
+    align-items: center;
+}
+
+.roadmap-milestone:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.roadmap-milestone:nth-child(even) .milestone-content {
+    text-align: right;
+}
+
+.milestone-marker {
+    position: absolute;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #64ffda;
+    transform: translateX(-50%);
+    z-index: 2;
+    border: 4px solid #0a0a0a;
+    animation: markerPulse 2s ease-in-out infinite;
+}
+
+.milestone-marker.current {
+    background: #1de9b6;
+    box-shadow: 0 0 20px rgba(29, 233, 182, 0.6);
+    animation: currentMarkerPulse 1.5s ease-in-out infinite;
+}
+
+.milestone-marker.future {
+    background: rgba(100, 255, 218, 0.3);
+    border-color: rgba(100, 255, 218, 0.5);
+}
+
+@keyframes markerPulse {
+    0%, 100% { transform: translateX(-50%) scale(1); }
+    50% { transform: translateX(-50%) scale(1.1); }
+}
+
+@keyframes currentMarkerPulse {
+    0%, 100% { 
+        transform: translateX(-50%) scale(1);
+        box-shadow: 0 0 20px rgba(29, 233, 182, 0.6);
+    }
+    50% { 
+        transform: translateX(-50%) scale(1.2);
+        box-shadow: 0 0 30px rgba(29, 233, 182, 0.8);
+    }
+}
+
+.milestone-content {
+    width: 45%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(100, 255, 218, 0.2);
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.milestone-content:hover {
+    transform: translateY(-5px);
+    border-color: rgba(100, 255, 218, 0.4);
+    box-shadow: 0 10px 30px rgba(100, 255, 218, 0.1);
+}
+
+.milestone-content h3 {
+    color: #64ffda;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.milestone-content > p {
+    color: #b0bec5;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.milestone-goals {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+}
+
+.milestone-goals li {
+    color: #90a4ae;
+    padding: 0.5rem 0;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.milestone-goals li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #1de9b6;
+    font-weight: bold;
+}
+
+.milestone-progress {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.milestone-progress .progress-bar {
+    flex: 1;
+    height: 6px;
+}
+
+.milestone-progress span {
+    font-size: 0.9rem;
+    color: #90a4ae;
+    white-space: nowrap;
+}
+
+/* Research Section */
+.research-section {
+    padding: 6rem 0;
+    background: linear-gradient(180deg, #16213e 0%, #0a0a0a 100%);
+}
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.research-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(100, 255, 218, 0.2);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.research-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(100, 255, 218, 0.1) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.research-card:hover::before {
+    opacity: 1;
+}
+
+.research-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(100, 255, 218, 0.4);
+    box-shadow: 0 15px 40px rgba(100, 255, 218, 0.2);
+}
+
+.research-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.research-card h3 {
+    color: #64ffda;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.research-card p {
+    color: #b0bec5;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.research-metrics {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.research-metrics .metric {
+    background: rgba(100, 255, 218, 0.1);
+    color: #64ffda;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid rgba(100, 255, 218, 0.2);
+}
+
+/* Call to Action Section */
+.cta-section {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.cta-content p {
+    font-size: 1.2rem;
+    color: #b0bec5;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-btn {
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.cta-btn.primary {
+    background: linear-gradient(135deg, #64ffda, #1de9b6);
+    color: #0a0a0a;
+}
+
+.cta-btn.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(100, 255, 218, 0.4);
+}
+
+.cta-btn.secondary {
+    background: transparent;
+    color: #64ffda;
+    border: 2px solid #64ffda;
+}
+
+.cta-btn.secondary:hover {
+    background: rgba(100, 255, 218, 0.1);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(100, 255, 218, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .horizon-metrics {
+        gap: 2rem;
+        justify-content: center;
+    }
+    
+    .quantum-horizon {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .horizon-ring[data-layer="1"] {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .horizon-ring[data-layer="2"] {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .horizon-ring[data-layer="3"] {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .tech-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .challenges-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .challenge-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .timeline-track {
+        left: 2rem;
+    }
+    
+    .roadmap-milestone {
+        flex-direction: column !important;
+        align-items: flex-start;
+        padding-left: 4rem;
+    }
+    
+    .roadmap-milestone:nth-child(even) .milestone-content {
+        text-align: left;
+    }
+    
+    .milestone-marker {
+        left: 2rem !important;
+    }
+    
+    .milestone-content {
+        width: 100%;
+    }
+    
+    .research-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+    
+    .hero-content {
+        padding: 1rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .metric-number {
+        font-size: 2rem;
+    }
+    
+    .quantum-horizon {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .horizon-ring[data-layer="1"] {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .horizon-ring[data-layer="2"] {
+        width: 130px;
+        height: 130px;
+    }
+    
+    .horizon-ring[data-layer="3"] {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .tech-card,
+    .challenge-card,
+    .milestone-content,
+    .research-card {
+        padding: 1.5rem;
+    }
+}
